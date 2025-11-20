@@ -1,0 +1,140 @@
+/* 🌿 General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🌿 Body Background */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  width: 100vw;
+
+  background: url("background.png")
+              no-repeat center center fixed;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content:lef;
+  align-items: center;
+  flex-direction: column;
+  color: #111111;
+  text-align: center;
+}
+
+/* 🌿 Title */
+h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+    position:absolute;
+  align-items: left;
+  top:15%;
+  left:10%;
+}
+
+p.quote {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  font-style: italic;
+  color: #1b4332;
+  position:absolute;
+  align-items: left;
+  top:35%;
+  left:10%;
+}
+
+/* 🌿 Input Bar */
+#input-container {
+  background: #99e47c;
+  border-radius: 30px;
+  padding: 10px 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items:left ;
+  width: 60%;
+  position: absolute;
+  max-width: 500px;
+  top:50%;
+  left:10%;
+  transform: translateY(-50%);
+
+}
+
+#emotionInput {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 1rem;
+  text-align: left;
+}
+
+button {
+  background: #2e5339;
+  color: #9aee92;
+  border: none;
+  padding: 10px 20px;
+  margin-left: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #3d704a;
+  transform: scale(1.05);
+}
+
+/* 🌿 Output Box */
+#output {
+  margin-top: 30px;
+  padding: 20px;
+  width: 70%;
+  max-width: 600px;
+  border-radius: 20px;
+  background: rgba(113, 231, 59, 0.9);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  display: none;
+  text-align: left;
+  position: absolute;
+  top:70%;
+  left:7%;
+  transform: translateY(-50%);
+}
+
+/* 🦋 Flying Butterflies */
+.butterfly {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: url('https://i.ibb.co/9rLjXQZ/butterfly.png') no-repeat center;
+  background-size: contain;
+  animation: fly 12s linear infinite;
+}
+
+@keyframes fly {
+  0%   { transform: translate(-10vw, 100vh) rotate(0deg); }
+  50%  { transform: translate(50vw, 50vh) rotate(180deg); }
+  100% { transform: translate(110vw, -10vh) rotate(360deg); }
+}
+
+/* 🍃 Falling Leaves */
+.leaf {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  background: url('https://i.ibb.co/ZhD9WJq/leaf.png') no-repeat center;
+  background-size: contain;
+  animation: fall linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes fall {
+  0%   { transform: translateY(-10vh) rotate(0deg); }
+  100% { transform: translateY(110vh) rotate(360deg); }
+}
